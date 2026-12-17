@@ -5,8 +5,16 @@
     <link>https://rustambek.org/blog</link>
     <description>ML Researcher at Safia and undergraduate researcher working on foundation models, protein language models, computational biology, speech technology, and AI safety.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 01 Oct 2026 01:36:00 +0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:08:18 +0500</lastBuildDate>
     <atom:link href="https://rustambek.org/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Plato&apos;s Key</title>
+      <link>https://rustambek.org/blog/platos-key</link>
+      <guid isPermaLink="true">https://rustambek.org/blog/platos-key</guid>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rustambek Urokov</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 14:08:18 +0500</pubDate>
+      <description>What if some skills of one LLM could be transferred to another one without knowledge distillation and expensive training? That is what Plato&apos;s Key is about, and it all happens at inference time.</description>
+    </item>
     <item>
       <title>Deep dive into flow models</title>
       <link>https://rustambek.org/blog/deep-dive-into-flow-models</link>

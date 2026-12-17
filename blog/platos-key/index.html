@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Plato&#39;s Key — Rustambek Urokov</title>
+<meta name="description" content="What if some skills of one LLM could be transferred to another one without knowledge distillation and expensive training? That is what Plato&#39;s Key is about, and it all happens at inference time.">
+<link rel="canonical" href="https://rustambek.org/blog/platos-key">
+<link rel="alternate" type="application/rss+xml" title="Rustambek Urokov" href="/rss.xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rustambek Urokov">
+<meta property="og:title" content="Plato&#39;s Key — Rustambek Urokov">
+<meta property="og:description" content="What if some skills of one LLM could be transferred to another one without knowledge distillation and expensive training? That is what Plato&#39;s Key is about, and it all happens at inference time.">
+<meta property="og:url" content="https://rustambek.org/blog/platos-key">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:image" content="https://rustambek.org/uploads/1d72f342-a28c-4447-9841-f3e187ed0b8f.jpg">
+
+<meta property="og:image:alt" content="Rustambek Urokov">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/static/fonts/instrumentserif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/ibmplexsans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/fonts.css">
+<link rel="stylesheet" href="/static/prose.css">
+<link rel="stylesheet" href="/static/site.css">
+<script src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<details class="nav-menu" id="nav-menu">
+  <summary><span class="vh">Menu</span></summary>
+  <div class="nav-panel">
+    <p class="nav-panel-name">Rustambek Urokov</p>
+    <nav aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/papers">Papers</a>
+      <a href="/projects">Projects</a>
+      <a href="/blog" aria-current="page">Writing</a>
+    </nav>
+  </div>
+</details>
+
+<header class="site-header">
+  <div class="page page-reading">
+    <div class="masthead">
+      <a class="wordmark" href="/">Rustambek Urokov</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/papers">Papers</a>
+        <a href="/projects">Projects</a>
+        <a href="/blog" aria-current="page">Writing</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="page page-reading">
+
+<article class="row">
+  <div class="txt">
+    <div class="article-head">
+      <p class="date">17 Dec 2026 &nbsp;·&nbsp; Rustambek Urokov</p>
+      <h1 class="post-title">Plato&#39;s Key</h1>
+    </div>
+    <div class="prose"><p>What if some skills of one LLM could be transferred to another one without knowledge distillation and expensive training?</p>
+<p>This is what Plato’s key is all about. A group of researchers figured out that injecting donor model’s hidden representations into another model can help it use the information extracted from the first. And it’s all inference-time experiment!</p>
+<p>A little background first:</p>
+<p>Platonic Representation Hypothesis states that independently trained neural networks may converge toward similar underlying representations of reality.</p>
+<p>However, geometrically similar representations are not necessarily functionally interchangeable. Plato’s key tries to prove that they can be made functionally interchangeable.</p>
+<p>The mechanism consists of 3 steps:</p>
+<ol>
+<li>
+<p>Extract the hidden state of “key” in donor model. For example, say Llama says “The color of the sky is blue”. And Qwen says “The color of the grass is green”. We extract the representation of “sky” from Llama. This is because LLMs already use key-value lookup, so we stick to keys.</p>
+</li>
+<li>
+<p>Translate the hidden state into the recipient’s coordinate system. Orthogonal rotation + one global scaling factor is enough for it.</p>
+</li>
+<li>
+<p>Inject the translated hidden representations into the recipient model’s corresponding location. In our case, we inject the hidden representation of “sky” into Qwen. As a result, we receive “The color of the grass is blue”.</p>
+</li>
+</ol>
+<p>Voila!</p>
+<p>We have successfully transferred a factual knowledge of our donor LLM into another one (for now, only factual knowledge was tested for this research experiment)</p>
+<p>The results are preliminary, but I think this is a wonderful foundation to test dozens of other hypothesis, like what other capabilities we can transfer using map representation, or what neurons are responsible for which capability.</p>
+<p>Here is the actual research: <a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key" rel="noopener noreferrer">hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>
+</div>
+  </div>
+</article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="page page-reading">
+    <p>Rustambek Urokov</p>
+  </div>
+</footer>
+</body>
+</html>
