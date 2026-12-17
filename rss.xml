@@ -32,7 +32,7 @@
       <description>Autoregressive models generate left to right and pay for it in both accuracy and cost. What diffusion models do instead, and where each one actually wins.</description>
     </item>
     <item>
-      <title>We tried to beat Pfam for BGC retrieval. Pfam won.</title>
+      <title>ESM-2 embeddings versus Pfam domains for BGC retrieval</title>
       <link>https://rustambek.org/blog/pfam-won</link>
       <guid isPermaLink="true">https://rustambek.org/blog/pfam-won</guid>
       <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rustambek Urokov</dc:creator>
